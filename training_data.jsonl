@@ -1,0 +1,196 @@
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "SyntaxError: expected ':'", "output": "add_colon_to_function"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "IndentationError: expected an indented block after function definition on line 1", "output": "fix_indentation"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}
+{"input": "TypeError: can only concatenate str (not \"int\") to str", "output": "fix_type_error"}

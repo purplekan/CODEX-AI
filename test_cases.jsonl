@@ -1,0 +1,36 @@
+{"input": "missing colon in function definition", "expected": "add_colon_to_function"}
+{"input": "function never called", "expected": "add_function_call"}
+{"input": "wrong variable name", "expected": "fix_variable_name"}
+{"input": "too many arguments given", "expected": "adjust_arguments_number"}
+{"input": "unexpected indent", "expected": "fix_indentation"}
+{"input": "missing return statement", "expected": "add_return_statement"}
+{"input": "incorrect operator used", "expected": "correct_operator"}
+{"input": "function not defined", "expected": "define_function"}
+{"input": "missing parentheses in function call", "expected": "add_parentheses"}
+{"input": "unreachable code detected", "expected": "remove_unreachable_code"}
+{"input": "variable not initialized", "expected": "initialize_variable"}
+{"input": "syntax error in if statement", "expected": "fix_if_syntax"}
+{"input": "list index out of range", "expected": "check_list_index"}
+{"input": "type mismatch in assignment", "expected": "correct_type_mismatch"}
+{"input": "missing import statement", "expected": "add_import_statement"}
+{"input": "function has no docstring", "expected": "add_docstring"}
+{"input": "unused variable detected", "expected": "remove_unused_variable"}
+{"input": "infinite loop detected", "expected": "break_infinite_loop"}
+{"input": "missing break statement in switch", "expected": "add_break_statement"}
+{"input": "incorrect function return type", "expected": "correct_return_type"}
+{"input": "missing exception handling", "expected": "add_exception_handling"}
+{"input": "deprecated function used", "expected": "replace_deprecated_function"}
+{"input": "unreachable code after return statement", "expected": "remove_unreachable_code_after_return"}
+{"input": "missing else clause", "expected": "add_else_clause"}
+{"input": "incorrect list comprehension syntax", "expected": "fix_list_comprehension"}
+{"input": "function too long", "expected": "refactor_function"}
+{"input": "missing type hint", "expected": "add_type_hint"}
+{"input": "incorrect dictionary key access", "expected": "fix_dict_key_access"}
+{"input": "unnecessary semicolon", "expected": "remove_unnecessary_semicolon"}
+{"input": "missing class definition", "expected": "add_class_definition"}
+{"input": "incorrect string formatting", "expected": "fix_string_formatting"}
+{"input": "function has too many parameters", "expected": "reduce_function_parameters"}
+{"input": "missing yield statement in generator", "expected": "add_yield_statement"}
+{"input": "incorrect lambda function syntax", "expected": "fix_lambda_syntax"}
+{"input": "missing import statement", "expected": "add_import_statement"}
+

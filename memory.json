@@ -1,0 +1,982 @@
+[
+    {
+        "timestamp": "2025-04-14T18:15:37.621435",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def say_hi()\n                ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T18:28:12.882714",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def afficher_message()\n                          ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T18:51:48.228172",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T18:54:43.435858",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:07.339602",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:09.520074",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:10.847093",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:12.373094",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:16.489972",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:18.345268",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:19.628944",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:10:21.379473",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:23.455636",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:24.898201",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:26.798979",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:29.023429",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:30.607890",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:35.182898",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:22:38.892353",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:41.947933",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:43.130239",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:44.629635",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:48.204781",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:49.635585",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:51.823300",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:54.121250",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:27:57.402791",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:29:13.383898",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:29:15.122786",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:29:19.811977",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:29:23.349896",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:29:27.594383",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:29:28.966627",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:36:25.050791",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:36:26.336646",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:36:27.783649",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:36:31.144846",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:36:32.650526",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:36:37.363017",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:00.156041",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:01.404589",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:04.667013",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:07.636172",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:09.556807",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:12.487046",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:13.897779",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:16.699501",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:19.384343",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:24.199849",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:25.491181",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:27.440990",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:29.974419",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:31.691211",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:33.712351",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:37.039839",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:40.818770",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:43.509527",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:45.266020",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:46.816326",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:48.858960",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:50.945288",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:52.800924",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:54.680537",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:56.236033",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:39:58.611838",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:00.833486",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:03.676825",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:06.114309",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:07.753176",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:10.046512",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:12.375884",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:13.897011",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:16.070468",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:18.680065",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:22.078968",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:24.602150",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:27.404478",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:30.974268",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:33.526522",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:35.009341",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:38.320943",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:42.601713",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:46.020062",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:48.420167",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:49.908956",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:52.188709",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:54.676334",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:56.198326",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:40:58.246782",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:00.983506",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:03.453612",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:04.994808",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:07.272162",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:09.581104",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:11.076821",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:13.153566",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:15.458939",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:16.869437",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:20.309060",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:22.118259",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:23.506443",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:25.781234",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:29.566790",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:31.651878",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:33.602950",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:35.052164",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:38.656230",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:40.008207",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:41.199742",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:43.483137",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:48.833582",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:52.168268",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:53.403215",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:56.714374",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:41:59.111844",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:01.120724",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:02.351938",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:04.476115",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:07.173103",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:10.916523",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:15.639142",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:17.358740",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:20.588271",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:22.820527",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:28.208244",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:29.381722",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:31.012750",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:32.262280",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:34.830254",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:37.045930",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:38.809874",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:40.729164",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:43.108448",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:44.802495",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:47.104817",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:49.912078",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:54.900193",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:56.120846",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:58.038263",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:42:59.307075",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:01.784398",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:05.455478",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:10.120005",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:11.668148",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:13.402144",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:14.665802",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:16.495203",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:17.851665",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:21.329458",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:26.660046",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:28.912654",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:30.383691",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:32.755399",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:34.994383",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:37.532633",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:39.349732",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:41.721938",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:43.849880",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:45.356828",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:47.668096",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:49.993456",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:51.513658",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:57.349551",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:43:59.293870",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:01.213231",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:02.867016",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:04.890789",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:06.434933",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:08.509947",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:11.190188",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:13.652143",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:15.165922",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:17.388967",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:21.366812",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:26.413016",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:30.215414",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:32.249237",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:33.803335",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:39.778478",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:42.067008",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:43.863518",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:45.690356",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:47.734146",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:49.248591",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:50.917583",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:52.937053",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:54.430478",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 1\n    def greet(name)\n                   ^\nSyntaxError: expected ':'",
+        "action": "add_colon_to_function"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:57.516768",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:44:59.194196",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:02.178416",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:03.674575",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:05.304816",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:06.935790",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:09.214540",
+        "error": "File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2\n    print(\"hi\")\n    ^\nIndentationError: expected an indented block after function definition on line 1",
+        "action": "fix_indentation"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:12.638403",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    },
+    {
+        "timestamp": "2025-04-14T20:45:14.375028",
+        "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Kenneth NONVIGNON\\PycharmProjects\\projet_ia\\buggy_code.py\", line 2, in <module>\n    print(\"J'ai \" + age + \" ans\")\n          ~~~~~~~~^~~~~\nTypeError: can only concatenate str (not \"int\") to str",
+        "action": "fix_type_error"
+    }
+]

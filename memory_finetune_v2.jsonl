@@ -1,0 +1,223 @@
+{"input": "Instruction: missing colon in function definition", "expected": "add_colon_to_function"}
+{"input": "Instruction: function never called", "expected": "add_function_call"}
+{"input": "Instruction: wrong variable name", "expected": "fix_variable_name"}
+{"input": "Instruction: too many arguments given", "expected": "adjust_arguments_number"}
+{"input": "Instruction: unexpected indent", "expected": "fix_indentation"}
+{"input": "Instruction: missing return statement", "expected": "add_return_statement"}
+{"input": "Instruction: incorrect operator used", "expected": "correct_operator"}
+{"input": "Instruction: function not defined", "expected": "define_function"}
+{"input": "Instruction: missing parentheses in function call", "expected": "add_parentheses"}
+{"input": "Instruction: unreachable code detected", "expected": "remove_unreachable_code"}
+{"input": "Instruction: variable not initialized", "expected": "initialize_variable"}
+{"input": "Instruction: syntax error in if statement", "expected": "fix_if_syntax"}
+{"input": "Instruction: list index out of range", "expected": "check_list_index"}
+{"input": "Instruction: type mismatch in assignment", "expected": "correct_type_mismatch"}
+{"input": "Instruction: missing import statement", "expected": "add_import_statement"}
+{"input": "Instruction: function has no docstring", "expected": "add_docstring"}
+{"input": "Instruction: unused variable detected", "expected": "remove_unused_variable"}
+{"input": "Instruction: infinite loop detected", "expected": "break_infinite_loop"}
+{"input": "Instruction: missing break statement in switch", "expected": "add_break_statement"}
+{"input": "Instruction: incorrect function return type", "expected": "correct_return_type"}
+{"input": "Instruction: missing exception handling", "expected": "add_exception_handling"}
+{"input": "Instruction: deprecated function used", "expected": "replace_deprecated_function"}
+{"input": "Instruction: unreachable code after return statement", "expected": "remove_unreachable_code_after_return"}
+{"input": "Instruction: missing else clause", "expected": "add_else_clause"}
+{"input": "Instruction: incorrect list comprehension syntax", "expected": "fix_list_comprehension"}
+{"input": "Instruction: function too long", "expected": "refactor_function"}
+{"input": "Instruction: missing type hint", "expected": "add_type_hint"}
+{"input": "Instruction: incorrect dictionary key access", "expected": "fix_dict_key_access"}
+{"input": "Instruction: unnecessary semicolon", "expected": "remove_unnecessary_semicolon"}
+{"input": "Instruction: missing class definition", "expected": "add_class_definition"}
+{"input": "Instruction: incorrect string formatting", "expected": "fix_string_formatting"}
+{"input": "Instruction: function has too many parameters", "expected": "reduce_function_parameters"}
+{"input": "Instruction: missing yield statement in generator", "expected": "add_yield_statement"}
+{"input": "Instruction: incorrect lambda function syntax", "expected": "fix_lambda_syntax"}
+{"input": "Instruction: missing import statement", "expected": "add_import_statement"}
+{"input": "Instruction: incorrect variable scope", "expected": "fix_variable_scope"}
+{"input": "Instruction: missing parentheses in print statement", "expected": "add_parentheses_to_print"}
+{"input": "Instruction: incorrect exception type", "expected": "correct_exception_type"}
+{"input": "Instruction: missing function arguments", "expected": "add_function_arguments"}
+{"input": "Instruction: incorrect file mode in open()", "expected": "fix_file_mode"}
+{"input": "Instruction: missing return type annotation", "expected": "add_return_type_annotation"}
+{"input": "Instruction: incorrect dictionary comprehension syntax", "expected": "fix_dict_comprehension"}
+{"input": "Instruction: missing break statement in loop", "expected": "add_break_statement_to_loop"}
+{"input": "Instruction: incorrect variable assignment", "expected": "fix_variable_assignment"}
+{"input": "Instruction: missing default case in switch statement", "expected": "add_default_case"}
+{"input": "Instruction: incorrect function call syntax", "expected": "fix_function_call_syntax"}
+{"input": "Instruction: missing class method", "expected": "add_class_method"}
+{"input": "Instruction: incorrect tuple unpacking", "expected": "fix_tuple_unpacking"}
+{"input": "Instruction: missing docstring for class", "expected": "add_class_docstring"}
+{"input": "Instruction: incorrect set comprehension syntax", "expected": "fix_set_comprehension"}
+{"input": "Instruction: missing assert statement in test", "expected": "add_assert_statement"}
+{"input": "Instruction: incorrect variable name in loop", "expected": "fix_loop_variable_name"}
+{"input": "Instruction: missing finally block in try-except", "expected": "add_finally_block"}
+{"input": "Instruction: incorrect method chaining", "expected": "fix_method_chaining"}
+{"input": "Instruction: missing type annotation for variable", "expected": "add_variable_type_annotation"}
+{"input": "Instruction: incorrect list slicing syntax", "expected": "fix_list_slicing"}
+{"input": "Instruction: missing context manager for file handling", "expected": "add_context_manager"}
+{"input": "Instruction: incorrect dictionary key assignment", "expected": "fix_dict_key_assignment"}
+{"input": "Instruction: missing import for type hinting", "expected": "add_import_for_type_hinting"}
+{"input": "Instruction: incorrect generator expression syntax", "expected": "fix_generator_expression"}
+{"input": "Instruction: missing type hint for function parameter", "expected": "add_function_parameter_type_hint"}
+{"input": "Instruction: incorrect variable name in function", "expected": "fix_function_variable_name"}
+{"input": "Instruction: missing return statement in generator", "expected": "add_return_statement_to_generator"}
+{"input": "Instruction: incorrect exception handling syntax", "expected": "fix_exception_handling_syntax"}
+{"input": "Instruction: missing import for JSON handling", "expected": "add_json_import"}
+{"input": "Instruction: incorrect string concatenation", "expected": "fix_string_concatenation"}
+{"input": "Instruction: missing type hint for class attribute", "expected": "add_class_attribute_type_hint"}
+{"input": "Instruction: incorrect method override", "expected": "fix_method_override"}
+{"input": "Instruction: missing import for regular expressions", "expected": "add_regex_import"}
+{"input": "Instruction: incorrect list method usage", "expected": "fix_list_method_usage"}
+{"input": "Instruction: missing semicolon in statement", "expected": "add_semicolon"}
+{"input": "Instruction: incorrect indentation in block", "expected": "fix_block_indentation"}
+{"input": "Instruction: missing argument in function call", "expected": "add_function_argument"}
+{"input": "Instruction: incorrect loop condition", "expected": "fix_loop_condition"}
+{"input": "Instruction: missing key in dictionary", "expected": "add_dictionary_key"}
+{"input": "Instruction: incorrect import statement", "expected": "fix_import_statement"}
+{"input": "Instruction: missing whitespace around operator", "expected": "add_whitespace_around_operator"}
+{"input": "Instruction: incorrect class inheritance", "expected": "fix_class_inheritance"}
+{"input": "Instruction: missing decorator for method", "expected": "add_method_decorator"}
+{"input": "Instruction: incorrect variable initialization", "expected": "fix_variable_initialization"}
+{"input": "Instruction: missing parentheses in expression", "expected": "add_parentheses_to_expression"}
+{"input": "Instruction: incorrect use of global variable", "expected": "fix_global_variable_usage"}
+{"input": "Instruction: missing default value in function parameter", "expected": "add_default_value_to_parameter"}
+{"input": "Instruction: incorrect use of list comprehension", "expected": "fix_list_comprehension_usage"}
+{"input": "Instruction: missing import for external library", "expected": "add_library_import"}
+{"input": "Instruction: incorrect use of ternary operator", "expected": "fix_ternary_operator"}
+{"input": "Instruction: missing colon in dictionary", "expected": "add_colon_to_dictionary"}
+{"input": "Instruction: incorrect use of lambda function", "expected": "fix_lambda_function"}
+{"input": "Instruction: missing return type in function", "expected": "add_function_return_type"}
+{"input": "Instruction: incorrect use of boolean operator", "expected": "fix_boolean_operator"}
+{"input": "Instruction: missing semicolon in statement", "expected": "add_semicolon"}
+{"input": "Instruction: incorrect indentation in block", "expected": "fix_block_indentation"}
+{"input": "Instruction: missing argument in function call", "expected": "add_function_argument"}
+{"input": "Instruction: incorrect loop condition", "expected": "fix_loop_condition"}
+{"input": "Instruction: missing key in dictionary", "expected": "add_dictionary_key"}
+{"input": "Instruction: incorrect import statement", "expected": "fix_import_statement"}
+{"input": "Instruction: missing whitespace around operator", "expected": "add_whitespace_around_operator"}
+{"input": "Instruction: incorrect class inheritance", "expected": "fix_class_inheritance"}
+{"input": "Instruction: missing decorator for method", "expected": "add_method_decorator"}
+{"input": "Instruction: incorrect variable initialization", "expected": "fix_variable_initialization"}
+{"input": "Instruction: missing parentheses in expression", "expected": "add_parentheses_to_expression"}
+{"input": "Instruction: incorrect use of global variable", "expected": "fix_global_variable_usage"}
+{"input": "Instruction: missing default value in function parameter", "expected": "add_default_value_to_parameter"}
+{"input": "Instruction: incorrect use of list comprehension", "expected": "fix_list_comprehension_usage"}
+{"input": "Instruction: missing import for external library", "expected": "add_library_import"}
+{"input": "Instruction: incorrect use of ternary operator", "expected": "fix_ternary_operator"}
+{"input": "Instruction: missing colon in dictionary", "expected": "add_colon_to_dictionary"}
+{"input": "Instruction: incorrect use of lambda function", "expected": "fix_lambda_function"}
+{"input": "Instruction: missing return type in function", "expected": "add_function_return_type"}
+{"input": "Instruction: incorrect use of boolean operator", "expected": "fix_boolean_operator"}
+{"input": "Instruction: missing docstring for function", "expected": "add_function_docstring"}
+{"input": "Instruction: incorrect method signature", "expected": "fix_method_signature"}
+{"input": "Instruction: missing exception in try block", "expected": "add_exception_to_try"}
+{"input": "Instruction: incorrect use of async function", "expected": "fix_async_function"}
+{"input": "Instruction: missing await in async function", "expected": "add_await_to_async_function"}
+{"input": "Instruction: incorrect use of f-string", "expected": "fix_f_string"}
+{"input": "Instruction: missing key in JSON object", "expected": "add_json_key"}
+{"input": "Instruction: incorrect use of set operation", "expected": "fix_set_operation"}
+{"input": "Instruction: missing initialization in loop", "expected": "add_loop_initialization"}
+{"input": "Instruction: incorrect use of recursion", "expected": "fix_recursion"}
+{"input": "Instruction: missing base case in recursion", "expected": "add_base_case_to_recursion"}
+{"input": "Instruction: incorrect use of map function", "expected": "fix_map_function"}
+{"input": "Instruction: missing filter condition", "expected": "add_filter_condition"}
+{"input": "Instruction: incorrect use of reduce function", "expected": "fix_reduce_function"}
+{"input": "Instruction: missing generator expression", "expected": "add_generator_expression"}
+{"input": "Instruction: incorrect use of zip function", "expected": "fix_zip_function"}
+{"input": "Instruction: missing unpacking in function call", "expected": "add_unpacking_to_function_call"}
+{"input": "Instruction: incorrect use of slicing", "expected": "fix_slicing"}
+{"input": "Instruction: missing step in range", "expected": "add_step_to_range"}
+{"input": "Instruction: incorrect use of enumerate", "expected": "fix_enumerate"}
+{"input": "Instruction: missing key in configuration file", "expected": "add_config_key"}
+{"input": "Instruction: incorrect use of logging", "expected": "fix_logging"}
+{"input": "Instruction: missing handler in logging", "expected": "add_logging_handler"}
+{"input": "Instruction: incorrect use of threading", "expected": "fix_threading"}
+{"input": "Instruction: missing lock in threading", "expected": "add_threading_lock"}
+{"input": "Instruction: incorrect use of multiprocessing", "expected": "fix_multiprocessing"}
+{"input": "Instruction: missing queue in multiprocessing", "expected": "add_multiprocessing_queue"}
+{"input": "Instruction: incorrect use of subprocess", "expected": "fix_subprocess"}
+{"input": "Instruction: missing timeout in subprocess", "expected": "add_subprocess_timeout"}
+{"input": "Instruction: incorrect use of context manager", "expected": "fix_context_manager"}
+{"input": "Instruction: missing close in file handling", "expected": "add_file_close"}
+{"input": "Instruction: incorrect use of open mode", "expected": "fix_open_mode"}
+{"input": "Instruction: missing encoding in file handling", "expected": "add_file_encoding"}
+{"input": "Instruction: incorrect use of CSV module", "expected": "fix_csv_module"}
+{"input": "Instruction: missing delimiter in CSV", "expected": "add_csv_delimiter"}
+{"input": "Instruction: incorrect use of JSON module", "expected": "fix_json_module"}
+{"input": "Instruction: missing dump in JSON", "expected": "add_json_dump"}
+{"input": "Instruction: incorrect use of XML module", "expected": "fix_xml_module"}
+{"input": "Instruction: missing tag in XML", "expected": "add_xml_tag"}
+{"input": "Instruction: incorrect use of HTTP request", "expected": "fix_http_request"}
+{"input": "Instruction: missing headers in HTTP request", "expected": "add_http_headers"}
+{"input": "Instruction: incorrect use of API response", "expected": "fix_api_response"}
+{"input": "Instruction: missing error handling in API call", "expected": "add_api_error_handling"}
+{"input": "Instruction: incorrect use of database query", "expected": "fix_database_query"}
+{"input": "Instruction: missing transaction in database", "expected": "add_database_transaction"}
+{"input": "Instruction: incorrect use of SQL syntax", "expected": "fix_sql_syntax"}
+{"input": "Instruction: missing index in database table", "expected": "add_database_index"}
+{"input": "Instruction: incorrect use of ORM", "expected": "fix_orm_usage"}
+{"input": "Instruction: missing migration in database", "expected": "add_database_migration"}
+{"input": "Instruction: incorrect use of cache", "expected": "fix_cache_usage"}
+{"input": "Instruction: missing expiration in cache", "expected": "add_cache_expiration"}
+{"input": "Instruction: incorrect use of regex", "expected": "fix_regex"}
+{"input": "Instruction: missing pattern in regex", "expected": "add_regex_pattern"}
+{"input": "Instruction: incorrect use of math function", "expected": "fix_math_function"}
+{"input": "Instruction: missing precision in calculation", "expected": "add_calculation_precision"}
+{"input": "Instruction: incorrect use of random module", "expected": "fix_random_module"}
+{"input": "Instruction: missing seed in random", "expected": "add_random_seed"}
+{"input": "Instruction: incorrect use of datetime module", "expected": "fix_datetime_module"}
+{"input": "Instruction: missing timezone in datetime", "expected": "add_datetime_timezone"}
+{"input": "Instruction: incorrect use of time module", "expected": "fix_time_module"}
+{"input": "Instruction: missing sleep in time", "expected": "add_time_sleep"}
+{"input": "Instruction: incorrect use of os module", "expected": "fix_os_module"}
+{"input": "Instruction: missing path in os", "expected": "add_os_path"}
+{"input": "Instruction: incorrect use of shutil module", "expected": "fix_shutil_module"}
+{"input": "Instruction: missing copy in shutil", "expected": "add_shutil_copy"}
+{"input": "Instruction: incorrect use of sys module", "expected": "fix_sys_module"}
+{"input": "Instruction: missing argv in sys", "expected": "add_sys_argv"}
+{"input": "Instruction: incorrect use of argparse", "expected": "fix_argparse"}
+{"input": "Instruction: missing argument in argparse", "expected": "add_argparse_argument"}
+{"input": "Instruction: incorrect use of unittest", "expected": "fix_unittest"}
+{"input": "Instruction: missing test case in unittest", "expected": "add_unittest_case"}
+{"input": "Instruction: incorrect use of pytest", "expected": "fix_pytest"}
+{"input": "Instruction: missing fixture in pytest", "expected": "add_pytest_fixture"}
+{"input": "Instruction: incorrect use of mock", "expected": "fix_mock"}
+{"input": "Instruction: missing patch in mock", "expected": "add_mock_patch"}
+{"input": "Instruction: incorrect use of coverage", "expected": "fix_coverage"}
+{"input": "Instruction: missing report in coverage", "expected": "add_coverage_report"}
+{"input": "Instruction: incorrect use of flake8", "expected": "fix_flake8"}
+{"input": "Instruction: missing configuration in flake8", "expected": "add_flake8_config"}
+{"input": "Instruction: incorrect use of black", "expected": "fix_black"}
+{"input": "Instruction: missing configuration in black", "expected": "add_black_config"}
+{"input": "Instruction: incorrect use of isort", "expected": "fix_isort"}
+{"input": "Instruction: missing configuration in isort", "expected": "add_isort_config"}
+{"input": "Instruction: incorrect use of mypy", "expected": "fix_mypy"}
+{"input": "Instruction: missing configuration in mypy", "expected": "add_mypy_config"}
+{"input": "Instruction: incorrect use of pylint", "expected": "fix_pylint"}
+{"input": "Instruction: missing configuration in pylint", "expected": "add_pylint_config"}
+{"input": "Instruction: incorrect use of bandit", "expected": "fix_bandit"}
+{"input": "Instruction: missing configuration in bandit", "expected": "add_bandit_config"}
+{"input": "Instruction: incorrect use of safety", "expected": "fix_safety"}
+{"input": "Instruction: missing configuration in safety", "expected": "add_safety_config"}
+{"input": "Instruction: incorrect use of pre-commit", "expected": "fix_pre_commit"}
+{"input": "Instruction: missing configuration in pre-commit", "expected": "add_pre_commit_config"}
+{"input": "Instruction: incorrect use of tox", "expected": "fix_tox"}
+{"input": "Instruction: missing configuration in tox", "expected": "add_tox_config"}
+{"input": "Instruction: incorrect use of virtualenv", "expected": "fix_virtualenv"}
+{"input": "Instruction: missing configuration in virtualenv", "expected": "add_virtualenv_config"}
+{"input": "Instruction: incorrect use of pipenv", "expected": "fix_pipenv"}
+{"input": "Instruction: missing configuration in pipenv", "expected": "add_pipenv_config"}
+{"input": "Instruction: incorrect use of poetry", "expected": "fix_poetry"}
+{"input": "Instruction: missing configuration in poetry", "expected": "add_poetry_config"}
+{"input": "Instruction: incorrect use of conda", "expected": "fix_conda"}
+{"input": "Instruction: missing configuration in conda", "expected": "add_conda_config"}
+{"input": "Instruction: incorrect use of requirements.txt", "expected": "fix_requirements_txt"}
+{"input": "Instruction: missing dependencies in requirements.txt", "expected": "add_requirements_dependencies"}
+{"input": "Instruction: incorrect use of setup.py", "expected": "fix_setup_py"}
+{"input": "Instruction: missing metadata in setup.py", "expected": "add_setup_metadata"}
+{"input": "Instruction: incorrect use of wheel", "expected": "fix_wheel"}
+{"input": "Instruction: missing configuration in wheel", "expected": "add_wheel_config"}
+{"input": "Instruction: incorrect use of sdist", "expected": "fix_sdist"}
+{"input": "Instruction: missing configuration in sdist", "expected": "add_sdist_config"}
+{"input": "Instruction: incorrect use of bdist", "expected": "fix_bdist"}
+{"input": "Instruction: missing configuration in bdist", "expected": "add_bdist_config"}
